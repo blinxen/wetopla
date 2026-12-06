@@ -1,5 +1,7 @@
 # Weekly todo planer
 
+*Moved to https://github.com/blinxen/blinools*
+
 ## Requirements
 
 - vim (used for editing tasks)
